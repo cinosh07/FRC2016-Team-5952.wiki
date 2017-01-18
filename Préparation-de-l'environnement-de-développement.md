@@ -208,9 +208,17 @@ RobotCamera1
 
 RobotCamera2
 
-./runCameraVision // Script a exécuter sur le raspberry pi 3 pour le système de vision
+**Script a exécuter sur le raspberry pi 3 pour le système de vision**
 
-http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up           // le script ./runCameraVision dois s'exécuter automatiquement au lancement du raspberry
+./runCameraVision
+
+**Changer le SSID de l'access point dans le fichier hostapd.conf ** Le but est de pouvoir différencié à quelle RPI3 on se branche pour les configuration et mettre le code dedans. Voir WIFI SSID plus haut.
+
+nano /etc/hostapd/hostapd.conf 
+
+**le script ./runCameraVision dois s'exécuter automatiquement au lancement du raspberry** (Déjà fais sur l'image vierge. Pour référence seulement)
+
+Référence: http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-uent)          
 
 	$ sudo apt-get install screen
 
@@ -233,10 +241,8 @@ http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up  
 
     $ sudo update-rc.d runCameraVision defaults
 
+**definir le wifi du RPI3 comme access point** (Déjà fais surment)
 
-
-https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/       // definir le wifi du RPI3 comme access point
-
-nano /etc/hostapd/hostapd.conf      // Changer le SSID de l'access point dans le fichier hostapd.conf 
-
+https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
+    
 ====================================================================================================================================
