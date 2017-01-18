@@ -66,11 +66,11 @@ http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la
 Commande autonome du robot (A Étudier)
 ====================================================================================================================================
 
-Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et acceleromètre)
+**Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et acceleromètre)**
 
 http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
 
-Exemples Java FRC et documentation du systeme de navigation NAVx
+**Exemples Java FRC et documentation du systeme de navigation NAVx**
 
 http://www.pdocs.kauailabs.com/navx-mxp/examples/
 
@@ -89,11 +89,11 @@ http://www.pdocs.kauailabs.com/navx-mxp/examples/rotate-to-angle/
 http://www.pdocs.kauailabs.com/navx-mxp/examples/data-monitor/
 
 
-Utilisation des PID pour moduler le controle autonome
+**Utilisation des PID pour moduler le controle autonome**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599721-operating-the-robot-with-feedback-from-sensors-pid-control
 
-Commande Autonomes
+**Commande Autonomes**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599740-running-commands-during-the-autonomous-period
 
@@ -107,37 +107,37 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599740-running-commands-duri
 ====================================================================================================================================
 Documentations Diverses (A Étudier)
 ====================================================================================================================================
-Comment voir la console et débugger le robot en java
+**Comment voir la console et débugger le robot en java**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599746-viewing-console-output
 
-Outil qui génère des algorythmes d'analyse d'image
+**Outil qui génère des algorythmes d'analyse d'image**
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/463566-introduction-to-grip
 
 https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
-Documentation sur l'utilisation du systeme de vision du roborio
+**Documentation sur l'utilisation du systeme de vision du roborio**
 
 https://wpilib.screenstepslive.com/s/4485/m/24194
 
-Utiliser une Raspberry PI comme système de vision pour FRC
+**Utiliser une Raspberry PI comme système de vision pour FRC**
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/682949-vision-processing-on-an-arm-coprocessor
 
-Utiliser Network Table pour parler au raspberry pi
+**Utiliser Network Table pour parler au raspberry pi**
 
 http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side
 
 http://wpilib.screenstepslive.com/s/4485/m/24194/l/479908-reading-array-values-published-by-networktables
 
-Exemple de switch de caméra sur un robot frc en java
+**Exemple de switch de caméra sur un robot frc en java**
 
 https://github.com/iron-claw-972/FRC2016/blob/master/src/org/usfirst/frc/team972/robot/Robot.java
 
 https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
-Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre
+**Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
 
