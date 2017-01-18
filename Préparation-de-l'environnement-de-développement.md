@@ -1,6 +1,6 @@
 Welcome to the FRC2016-Team-5952 wiki!
 
-Préparation de l'environnement de développement
+
 
 ====================================================================================================================================
 Fichers et repertoires dans le fichier zip a installer sur votre ordi
