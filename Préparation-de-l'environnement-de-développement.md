@@ -196,7 +196,7 @@ Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /
 ====================================================================================================================================
 Commandes et paramètres pour Raspberry Pi 3
 ====================================================================================================================================
-**Image vierge du Raspberry PI**
+**Image vierge du Raspberry PI** (Téléchargez seulement sur un seul ordinateur du lab de robotique. Sur un qui possède un lecteur de carte SD. Fichier très volumineux de 14Gb)
 
 https://drive.google.com/open?id=0B53vpIVH5AGyZXFFRURWUmlNeUE
 
