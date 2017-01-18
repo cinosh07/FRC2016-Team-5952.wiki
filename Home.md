@@ -1,0 +1,166 @@
+Welcome to the FRC2016-Team-5952 wiki!
+
+Préparation de l'environnement de développement
+
+====================================================================================================================================
+Fichers et repertoires dans le fichier zip a installer sur votre ordi
+====================================================================================================================================
+
+Creer un compte d'utilisateur sur le site github: https://github.com/
+Installer navx-mxp\setup.exe
+Copier le repertoire "GRIP-master" sur votre ordi
+Pour executer "GRIP-master" à l'invite de commande tapez: gradlew.bat :ui:run
+====================================================================================================================================
+
+
+
+
+
+
+====================================================================================================================================
+A Telecharger et installer
+====================================================================================================================================
+
+https://tortoisesvn.net/downloads.html
+https://www.sdcard.org/downloads/formatter_4/
+https://sourceforge.net/projects/win32diskimager/
+https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi
+https://winscp.net/download/WinSCP-5.9.3-Setup.exe
+
+====================================================================================================================================
+
+
+
+
+
+
+====================================================================================================================================
+Pour Eclipse installer plugins dans le menu Help install new software
+====================================================================================================================================
+
+http://download.eclipse.org/buildship/updates/e46/releases/2.x
+http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la page)
+
+====================================================================================================================================
+
+
+
+
+
+
+
+====================================================================================================================================
+Commande autonome du robot (A Etudier)
+====================================================================================================================================
+
+Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et accelerometre)
+http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
+
+Exemples Java FRC et documentation du systeme de navigation NAVx
+http://www.pdocs.kauailabs.com/navx-mxp/examples/
+http://www.pdocs.kauailabs.com/navx-mxp/examples/field-oriented-drive/
+
+Utilisation des PID pour moduler le controle autonime
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599721-operating-the-robot-with-feedback-from-sensors-pid-control
+
+Commande Autonomes
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599740-running-commands-during-the-autonomous-period
+
+====================================================================================================================================
+
+
+
+
+
+
+====================================================================================================================================
+Documentations Diverses (A Etudier)
+====================================================================================================================================
+
+Outil qui genere des algorythmes d'analyse d'image
+https://wpilib.screenstepslive.com/s/4485/m/24194/l/463566-introduction-to-grip
+
+Documentation sur l'utilisation du systeme de vision du roborio
+https://wpilib.screenstepslive.com/s/4485/m/24194
+
+Utiliser une Raspberry PI comme systeme de vision pour FRC
+https://wpilib.screenstepslive.com/s/4485/m/24194/l/682949-vision-processing-on-an-arm-coprocessor
+
+Utiliser Network Table pour parler au raspberry pi
+http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side
+http://wpilib.screenstepslive.com/s/4485/m/24194/l/479908-reading-array-values-published-by-networktables
+
+Exemple de switch de camera sur un robot frc en java
+https://github.com/iron-claw-972/FRC2016/blob/master/src/org/usfirst/frc/team972/robot/Robot.java
+https://www.chiefdelphi.com/forums/showthread.php?t=152336
+
+Examples Java controle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599713-gyros-measuring-rotation-and-controlling-robot-driving-direction
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599715-ultrasonic-sensors-measuring-robot-distance-to-a-surface
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599706-on-off-control-of-motors-and-other-mechanisms-relays
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599707-operating-a-compressor-for-pneumatics
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599708-operating-pneumatic-cylinders-solenoids
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599702-driving-motors-with-speed-controller-objects-victors-talons-and-jaguars
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599703-repeatable-low-power-movement-controlling-servos-with-wpilib
+http://wpilib.screenstepslive.com/s/4485/m/13809/l/599723-joysticks
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-switches-to-control-behavior
+
+====================================================================================================================================
+
+
+
+
+
+
+
+====================================================================================================================================
+Commande ordi windows
+====================================================================================================================================
+
+gradlew.bat build // Commande pour compiler l'application java pour la vision par camera sur raspberry pi 3
+
+====================================================================================================================================
+
+
+
+
+
+
+
+====================================================================================================================================
+Commande Pour Raspberry Pi 3
+====================================================================================================================================
+
+./runCameraVision // Script a executer sur le raspberry pi 3 pour le systeme de vision
+http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up           // le script ./runCameraVision dois s'executer automatiquement au lancement du raspberry
+
+	$ sudo apt-get install screen
+
+	$ mkdir /home/pi/Robot2017   // C'est le repertoire dans lequel on mets le code du camera server
+
+    $ sudo nano /etc/init.d/runCameraVision
+
+	add those 2 lines:
+	
+	cd /home/pi/Robot2017
+	./runCameraServer
+	
+    Save and exit: Ctrl+X, Y, Enter
+
+    Make the script executable:
+
+    $ sudo chmod 755 /etc/init.d/runCameraVision
+
+    Register script to be run at startup:
+
+    $ sudo update-rc.d runCameraVision defaults
+
+
+
+https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/       // definir le wifi du RPI3 comme access point
+
+nano /etc/hostapd/hostapd.conf      // Changer le SSID de l'access point dans le fichier hostapd.conf 
+
+====================================================================================================================================
