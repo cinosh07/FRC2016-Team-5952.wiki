@@ -11,7 +11,7 @@ Créer un compte d'utilisateur sur le site github: https://github.com/
 Téléchargez et décompressez navx-mxp
 http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
 
-Téléchargez et décompressez l'outil Grip qui nous sert à générer des algorythmes en Java pour la détection des objets dans l'image.
+Téléchargez et décompressez l'outil Grip qui nous sert à générer automatiquement des algorithmes en Java pour la détection des objets dans l'image.
 https://github.com/WPIRoboticsProjects/GRIP/archive/master.zip
 
 Pour exécuter "GRIP-master" à l'invite de commande tapez: 
