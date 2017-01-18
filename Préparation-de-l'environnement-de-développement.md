@@ -38,6 +38,8 @@ https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi
 
 https://winscp.net/download/WinSCP-5.9.3-Setup.exe
 
+https://notepad-plus-plus.org/download/v7.3.1.html
+
 ====================================================================================================================================
 
 
