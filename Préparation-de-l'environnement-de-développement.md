@@ -6,7 +6,7 @@ Bienvenue sur le Wiki de l'équipe FRC 5952
 À faire sur votre ordi
 ====================================================================================================================================
 
-Creer un compte d'utilisateur sur le site github: https://github.com/
+Créer un compte d'utilisateur sur le site github: https://github.com/
 
 Téléchargez navx-mxp
 http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
@@ -14,7 +14,7 @@ http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
 Téléchargez l'outil Grip
 https://github.com/WPIRoboticsProjects/GRIP/archive/master.zip
 
-Pour executer "GRIP-master" à l'invite de commande tapez: 
+Pour exécuter "GRIP-master" à l'invite de commande tapez: 
 gradlew.bat :ui:run
 
 ====================================================================================================================================
@@ -66,11 +66,11 @@ http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la
 Commande autonome du robot (A Étudier)
 ====================================================================================================================================
 
-**Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et acceleromètre)**
+**Systeme de Navigation NAVx que l'on va utiliser pour automatiser le déplacement du robot (Système gyroscopique, compass et acceleromètre)**
 
 http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
 
-**Exemples Java FRC et documentation du systeme de navigation NAVx**
+**Exemples Java FRC et documentation du système de navigation NAVx**
 
 http://www.pdocs.kauailabs.com/navx-mxp/examples/
 
@@ -89,7 +89,7 @@ http://www.pdocs.kauailabs.com/navx-mxp/examples/rotate-to-angle/
 http://www.pdocs.kauailabs.com/navx-mxp/examples/data-monitor/
 
 
-**Utilisation des PID pour moduler le controle autonome**
+**Utilisation des PID pour moduler le contrôle autonome**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599721-operating-the-robot-with-feedback-from-sensors-pid-control
 
@@ -111,13 +111,13 @@ Documentations Diverses (A Étudier)
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599746-viewing-console-output
 
-**Outil qui génère des algorythmes d'analyse d'image**
+**Outil qui génère des algorithmes d'analyse d'image**
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/463566-introduction-to-grip
 
 https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
-**Documentation sur l'utilisation du systeme de vision du roborio**
+**Documentation sur l'utilisation du système de vision du roborio**
 
 https://wpilib.screenstepslive.com/s/4485/m/24194
 
@@ -125,13 +125,13 @@ https://wpilib.screenstepslive.com/s/4485/m/24194
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/682949-vision-processing-on-an-arm-coprocessor
 
-**Utiliser Network Table pour parler au raspberry pi**
+**Utiliser Network Table pour parler au Raspberry pi**
 
 http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side
 
 http://wpilib.screenstepslive.com/s/4485/m/24194/l/479908-reading-array-values-published-by-networktables
 
-**Exemple de switch de caméra sur un robot frc en java**
+**Exemple de switch de caméra sur un robot FRC en java**
 
 https://github.com/iron-claw-972/FRC2016/blob/master/src/org/usfirst/frc/team972/robot/Robot.java
 
@@ -174,15 +174,15 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-
 
 
 ====================================================================================================================================
-Commandes ordi windows
+Commandes ordi Windows
 ====================================================================================================================================
-**Commande pour compiler le système de vision.** Les projets sont dans le repertoire workspace de Eclipse Neon. Dans le repertoire racine du projet eclipse: (Vision System 5952). Tapez à l'invite de commande:
+**Commande pour compiler le système de vision.** Les projets sont dans le répertoire workspace de Eclipse Neon. Dans le répertoire racine du projet Eclipse: (Vision System 5952). Tapez à l'invite de commande:
 
 gradlew.bat build 
 
-Les fichiers compilés vont se retrouver dans le dossier du projet, dans le repertoire /output.
+Les fichiers compilés vont se retrouver dans le dossier du projet, dans le répertoire /output.
 
-Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /output vers le repertoire /home/pi/Robot2017/ du raspberry pi.
+Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /output vers le répertoire /home/pi/Robot2017/ du Raspberry pi. (Si c'est un update du code que vous faites, transférez seulement le fichier CameraVision-all.jar afin d'éviter à avoir à refaire les configurations dans le fichier config.properties en l'écrasant)
 
 ====================================================================================================================================
 
