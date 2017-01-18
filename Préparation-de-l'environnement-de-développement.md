@@ -196,13 +196,13 @@ Commande Pour Raspberry Pi 3
 
 **Mot de passe Wifi du rapsberry pi 3:** À venir par message
 
-**SSID Pour le robot de programmation**
+**WIFI SSID Pour le robot de programmation**
 
 RobotDevCamera1
 
 RobotDevCamera2
 
-**SSID Pour le robot 2017**
+**WIFI SSID Pour le robot 2017**
 
 RobotCamera1
 
