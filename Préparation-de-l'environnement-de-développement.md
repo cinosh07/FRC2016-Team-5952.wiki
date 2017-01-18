@@ -191,14 +191,22 @@ gradlew.bat build // Commande pour compiler l'application java pour la vision pa
 Commande Pour Raspberry Pi 3
 ====================================================================================================================================
 **Login rapsberry pi 3:** pi
+
 **Mot de passe rapsberry pi 3:** robot5952
+
 **Mot de passe Wifi du rapsberry pi 3:** À venir par message
+
 **SSID Pour le robot de programmation**
+
 RobotDevCamera1
-RobotDevCamera1
+
+RobotDevCamera2
+
 **SSID Pour le robot 2017**
+
 RobotCamera1
-RobotCamera1
+
+RobotCamera2
 
 ./runCameraVision // Script a exécuter sur le raspberry pi 3 pour le système de vision
 
