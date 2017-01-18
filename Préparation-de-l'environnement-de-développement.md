@@ -107,11 +107,15 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599740-running-commands-duri
 ====================================================================================================================================
 Documentations Diverses (A Étudier)
 ====================================================================================================================================
+Comment voir la console et débugger le robot en java
+
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/599746-viewing-console-output
 
 Outil qui génère des algorythmes d'analyse d'image
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/463566-introduction-to-grip
 
+https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
 Documentation sur l'utilisation du systeme de vision du roborio
 
