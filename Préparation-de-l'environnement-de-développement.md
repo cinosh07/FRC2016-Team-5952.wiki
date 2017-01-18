@@ -14,6 +14,7 @@ Copier le repertoire "GRIP-master" sur votre ordi
 
 Pour executer "GRIP-master" à l'invite de commande tapez: 
 gradlew.bat :ui:run
+
 ====================================================================================================================================
 
 
