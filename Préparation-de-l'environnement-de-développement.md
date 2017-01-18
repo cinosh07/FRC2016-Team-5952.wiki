@@ -99,6 +99,7 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overvie
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599713-gyros-measuring-rotation-and-controlling-robot-driving-direction
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft
 http://wpilib.screenstepslive.com/s/4485/m/13809/l/599715-ultrasonic-sensors-measuring-robot-distance-to-a-surface
+http://devilqube.blogspot.ca/2013/02/using-ultrasonic-range-finder-with.html
 http://wpilib.screenstepslive.com/s/4485/m/13809/l/599706-on-off-control-of-motors-and-other-mechanisms-relays
 http://wpilib.screenstepslive.com/s/4485/m/13809/l/599707-operating-a-compressor-for-pneumatics
 http://wpilib.screenstepslive.com/s/4485/m/13809/l/599708-operating-pneumatic-cylinders-solenoids
