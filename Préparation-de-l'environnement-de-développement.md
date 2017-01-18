@@ -176,9 +176,9 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-
 ====================================================================================================================================
 Commandes ordi windows
 ====================================================================================================================================
-Les projets sont dans le repertoire workspace de Eclipse Neon. Dans le repertoire racine du projet eclipse: (Vision System 5952).
+**Commande pour compiler le système de vision.** Les projets sont dans le repertoire workspace de Eclipse Neon. Dans le repertoire racine du projet eclipse: (Vision System 5952). Tapez à l'invite de commande:
 
-gradlew.bat build // Commande pour compiler l'application java pour la vision par caméra sur raspberry pi 3
+gradlew.bat build 
 
 ====================================================================================================================================
 
