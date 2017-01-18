@@ -195,6 +195,10 @@ Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /
 ====================================================================================================================================
 Commandes et paramètres pour Raspberry Pi 3
 ====================================================================================================================================
+**Image vierge du Raspberry PI**
+
+https://drive.google.com/open?id=0B53vpIVH5AGyZXFFRURWUmlNeUE
+
 **Login rapsberry pi 3:** pi
 
 **Mot de passe rapsberry pi 3:** robot5952
