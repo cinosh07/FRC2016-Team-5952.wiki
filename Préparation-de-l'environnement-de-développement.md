@@ -25,7 +25,7 @@ gradlew.bat :ui:run
 
 
 ====================================================================================================================================
-A Telecharger et installer
+A Télécharger et installer
 ====================================================================================================================================
 http://get.pi4j.com/download/pi4j-1.1.zip
 
@@ -63,10 +63,10 @@ http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la
 
 
 ====================================================================================================================================
-Commande autonome du robot (A Etudier)
+Commande autonome du robot (A Étudier)
 ====================================================================================================================================
 
-Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et accelerometre)
+Systeme de Navigation NAVx que l'on va utiliser pour automatiser le deplacement du robot (Systeme gyroscopique, compass et acceleromètre)
 
 http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
 
@@ -89,7 +89,7 @@ http://www.pdocs.kauailabs.com/navx-mxp/examples/rotate-to-angle/
 http://www.pdocs.kauailabs.com/navx-mxp/examples/data-monitor/
 
 
-Utilisation des PID pour moduler le controle autonime
+Utilisation des PID pour moduler le controle autonome
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599721-operating-the-robot-with-feedback-from-sensors-pid-control
 
@@ -105,18 +105,19 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599740-running-commands-duri
 
 
 ====================================================================================================================================
-Documentations Diverses (A Etudier)
+Documentations Diverses (A Étudier)
 ====================================================================================================================================
 
-Outil qui genere des algorythmes d'analyse d'image
+Outil qui génère des algorythmes d'analyse d'image
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/463566-introduction-to-grip
+
 
 Documentation sur l'utilisation du systeme de vision du roborio
 
 https://wpilib.screenstepslive.com/s/4485/m/24194
 
-Utiliser une Raspberry PI comme systeme de vision pour FRC
+Utiliser une Raspberry PI comme système de vision pour FRC
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/682949-vision-processing-on-an-arm-coprocessor
 
@@ -126,13 +127,13 @@ http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-network
 
 http://wpilib.screenstepslive.com/s/4485/m/24194/l/479908-reading-array-values-published-by-networktables
 
-Exemple de switch de camera sur un robot frc en java
+Exemple de switch de caméra sur un robot frc en java
 
 https://github.com/iron-claw-972/FRC2016/blob/master/src/org/usfirst/frc/team972/robot/Robot.java
 
 https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
-Examples Java controle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre
+Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
 
@@ -169,10 +170,10 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-
 
 
 ====================================================================================================================================
-Commande ordi windows
+Commandes ordi windows
 ====================================================================================================================================
 
-gradlew.bat build // Commande pour compiler l'application java pour la vision par camera sur raspberry pi 3
+gradlew.bat build // Commande pour compiler l'application java pour la vision par caméra sur raspberry pi 3
 
 ====================================================================================================================================
 
@@ -186,9 +187,9 @@ gradlew.bat build // Commande pour compiler l'application java pour la vision pa
 Commande Pour Raspberry Pi 3
 ====================================================================================================================================
 
-./runCameraVision // Script a executer sur le raspberry pi 3 pour le systeme de vision
+./runCameraVision // Script a exécuter sur le raspberry pi 3 pour le système de vision
 
-http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up           // le script ./runCameraVision dois s'executer automatiquement au lancement du raspberry
+http://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up           // le script ./runCameraVision dois s'exécuter automatiquement au lancement du raspberry
 
 	$ sudo apt-get install screen
 
