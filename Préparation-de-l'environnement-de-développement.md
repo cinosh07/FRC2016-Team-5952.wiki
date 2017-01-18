@@ -218,7 +218,9 @@ RobotCamera1
 
 RobotCamera2
 
-**Script a exécuter sur le raspberry pi 3 pour le système de vision**. Repertoire /home/pi/Robot2017
+**Script a exécuter sur le raspberry pi 3 pour le système de vision**.
+
+`cd /home/pi/Robot2017`
 
 `./runCameraVision`
 
