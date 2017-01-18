@@ -180,6 +180,10 @@ Commandes ordi windows
 
 gradlew.bat build 
 
+Les fichiers compilés vont se retrouver dans le dossier du projet, dans le repertoire /output.
+
+Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /output vers le repertoire /home/pi/Robot2017/ du raspberry pi.
+
 ====================================================================================================================================
 
 
