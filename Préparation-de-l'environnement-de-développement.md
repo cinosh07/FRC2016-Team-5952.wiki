@@ -2,16 +2,18 @@
 À faire sur votre ordi
 ====================================================================================================================================
 
-Créer un compte d'utilisateur sur le site github: https://github.com/
+**Créer un compte d'utilisateur sur le site github: https://github.com/**
 
-Téléchargez et décompressez navx-mxp
+**Téléchargez et décompressez navx-mxp**
 http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
 
-Téléchargez et décompressez l'outil Grip qui nous sert à générer automatiquement des algorithmes en Java pour la détection des objets dans l'image.
+**Téléchargez et décompressez l'outil Grip qui nous sert à générer automatiquement des algorithmes en Java pour la détection des objets dans l'image.**
+
 https://github.com/WPIRoboticsProjects/GRIP/archive/master.zip
 
-Pour exécuter "GRIP-master" à l'invite de commande tapez: 
-gradlew.bat :ui:run
+**Pour exécuter "GRIP-master" à l'invite de commande tapez: **
+
+`gradlew.bat :ui:run`
 
 ====================================================================================================================================
 
@@ -174,11 +176,13 @@ Commandes ordi Windows
 ====================================================================================================================================
 **Commande pour compiler le système de vision.** Les projets sont dans le répertoire workspace de Eclipse Neon. Dans le répertoire racine du projet Eclipse: (Vision System 5952). Tapez à l'invite de commande:
 
-gradlew.bat build 
+`gradlew.bat build `
 
 Les fichiers compilés vont se retrouver dans le dossier du projet, dans le répertoire /output.
 
-Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /output vers le répertoire /home/pi/Robot2017/ du Raspberry pi. (Si c'est un update du code que vous faites, transférez seulement le fichier CameraVision-all.jar afin d'éviter à avoir à refaire les configurations dans le fichier config.properties en l'écrasant)
+Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /output vers le répertoire /home/pi/Robot2017/ du Raspberry pi. 
+
+(Si c'est un update du code que vous faites, transférez seulement le fichier CameraVision-all.jar afin d'éviter à avoir à refaire les configurations dans le fichier config.properties en l'écrasant)
 
 ====================================================================================================================================
 
@@ -215,11 +219,11 @@ RobotCamera2
 
 **Script a exécuter sur le raspberry pi 3 pour le système de vision**. Repertoire /home/pi/Robot2017
 
-./runCameraVision
+`./runCameraVision`
 
 **Changer le SSID de l'access point dans le fichier hostapd.conf ** Le but est de pouvoir différencié à quelle RPI3 on se branche pour les configuration et mettre le code dedans. Voir WIFI SSID plus haut.
 
-sudo nano /etc/hostapd/hostapd.conf 
+`sudo nano /etc/hostapd/hostapd.conf `
 
 **le script ./runCameraVision dois s'exécuter automatiquement au lancement du raspberry** (Déjà fais sur l'image vierge. Pour référence seulement)
 
