@@ -241,7 +241,7 @@ Référence: http://raspberrypi.stackexchange.com/questions/8734/execute-script-
 
     $ sudo update-rc.d runCameraVision defaults
 
-**definir le wifi du RPI3 comme access point** (Déjà fais sur l'image vierge. Pour référence seulement)
+**Définir le wifi du RPI3 comme access point** (Déjà fais sur l'image vierge. Pour référence seulement)
 
 https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
     
