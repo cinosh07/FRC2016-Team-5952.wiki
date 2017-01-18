@@ -5,6 +5,7 @@
 **Créer un compte d'utilisateur sur le site github: https://github.com/**
 
 **Téléchargez et décompressez navx-mxp**
+
 http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
 
 **Téléchargez et décompressez l'outil Grip qui nous sert à générer automatiquement des algorithmes en Java pour la détection des objets dans l'image.**
