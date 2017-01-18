@@ -1,4 +1,4 @@
-Welcome to the FRC2016-Team-5952 wiki!
+Bienvenue sur le Wiki de l'équipe FRC 5952
 
 
 
