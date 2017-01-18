@@ -214,7 +214,7 @@ RobotCamera2
 
 **Changer le SSID de l'access point dans le fichier hostapd.conf ** Le but est de pouvoir différencié à quelle RPI3 on se branche pour les configuration et mettre le code dedans. Voir WIFI SSID plus haut.
 
-nano /etc/hostapd/hostapd.conf 
+sudo nano /etc/hostapd/hostapd.conf 
 
 **le script ./runCameraVision dois s'exécuter automatiquement au lancement du raspberry** (Déjà fais sur l'image vierge. Pour référence seulement)
 
