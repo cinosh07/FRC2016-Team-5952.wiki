@@ -3,14 +3,16 @@ Bienvenue sur le Wiki de l'équipe FRC 5952
 
 
 ====================================================================================================================================
-Fichers et repertoires dans le fichier zip a installer sur votre ordi
+À faire sur votre ordi
 ====================================================================================================================================
 
 Creer un compte d'utilisateur sur le site github: https://github.com/
 
-Installer navx-mxp\setup.exe
+Téléchargez navx-mxp
+http://www.kauailabs.com/public_files/navx-mxp/navx-mxp.zip
 
-Copier le repertoire "GRIP-master" sur votre ordi
+Téléchargez l'outil Grip
+https://github.com/WPIRoboticsProjects/GRIP/archive/master.zip
 
 Pour executer "GRIP-master" à l'invite de commande tapez: 
 gradlew.bat :ui:run
