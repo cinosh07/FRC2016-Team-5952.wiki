@@ -4,6 +4,7 @@
 
 Vous trouverez ici toutes les infos pour préparer la programmation du robot 2017 de l'équipe Robuck 5952 pour la First Robotic Competition. Nous sommes une équipe toute jeune qui en est à sa deuxième année à la FRC. L'équipe est composée de jeune qui ont entre 14 ans et 18 ans. Ils sont supportés par 7 mentors adultes qui les guides dans tout les aspect de la construction du robot. Le robot de l'an dernier avait été programmé avec LabView. Cet année nous avons décidé de passer aux choses sérieuses et de faire la programmation du robot en java.
 
+
 http://www.firstinspires.org/robotics/frc
 ![](https://scontent-yyz1-1.xx.fbcdn.net/v/t31.0-8/15936553_717632395061954_6034748314547325326_o.jpg?oh=f97975052bf82304b3e133668c2e2a02&oe=59194413)
 
