@@ -13,7 +13,5 @@ Voyez notre équipe en action lors de la construction, en 45 jours, du robot de 
 
 [![Robot en Action](https://img.youtube.com/vi/IUoTG2JF4IA/0.jpg)](https://www.youtube.com/watch?v=IUoTG2JF4IA)
 
-![](https://scontent-yyz1-1.xx.fbcdn.net/v/t1.0-9/12717350_560634037428458_7329584615995247199_n.jpg?oh=858df94fa338f912feb02e99ada86efd&oe=591FE232)
-
 
 **[Next: Préparation de l'environnement de développement](https://github.com/cinosh07/FRC2016-Team-5952/wiki/Pr%C3%A9paration-de-l'environnement-de-d%C3%A9veloppement) **
