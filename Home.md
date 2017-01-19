@@ -8,7 +8,7 @@ Vous pouvez nous suivre sur notre page facebook. https://www.facebook.com/5259fr
 
 Voyez notre équipe en action lors de la construction, en 45 jours, du robot de l'an dernier.
 
-https://www.youtube.com/watch?v=IUoTG2JF4IA
+[![Robot en Action](https://img.youtube.com/vi/IUoTG2JF4IA/0.jpg)](https://www.youtube.com/watch?v=IUoTG2JF4IA)
 
 ![](https://scontent-yyz1-1.xx.fbcdn.net/v/t31.0-8/15936553_717632395061954_6034748314547325326_o.jpg?oh=f97975052bf82304b3e133668c2e2a02&oe=59194413)
 
