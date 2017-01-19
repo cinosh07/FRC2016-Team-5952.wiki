@@ -13,3 +13,6 @@ Voyez notre équipe en action lors de la construction, en 45 jours, du robot de 
 ![](https://scontent-yyz1-1.xx.fbcdn.net/v/t31.0-8/15936553_717632395061954_6034748314547325326_o.jpg?oh=f97975052bf82304b3e133668c2e2a02&oe=59194413)
 
 ![](https://scontent-yyz1-1.xx.fbcdn.net/v/t1.0-9/12717350_560634037428458_7329584615995247199_n.jpg?oh=858df94fa338f912feb02e99ada86efd&oe=591FE232)
+
+
+**[Next: Préparation de l'environnement de développement](https://github.com/cinosh07/FRC2016-Team-5952/wiki/Pr%C3%A9paration-de-l'environnement-de-d%C3%A9veloppement) **
