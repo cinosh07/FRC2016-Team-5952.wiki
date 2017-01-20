@@ -275,6 +275,14 @@ puis appuyez sur enter
 
 `sudo reboot`
 
+Pour réactiver temporairement le hotspot tapez à l'invite de commande
+
+`sudo ifconfig wlan0 up`
+
+Pour désactiver de nouveau le hotspot tapez à l'invite de commande
+
+`sudo ifconfig wlan0 down`
+
 **Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débuger le code en le lancant manuellement.**
 
 `killall java`
