@@ -258,5 +258,25 @@ Référence: http://raspberrypi.stackexchange.com/questions/8734/execute-script-
 **Définir le wifi du RPI3 comme access point** (Déjà fais sur l'image vierge. Pour référence seulement)
 
 https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
+
+**Désactiver le wifi hotspot du RPI3** 
+
+`sudo nano /etc/init.d/cameravision`
+
+À la fin du document ajouter 
+
+`sudo ifconfig wlan0 down`
+
+`ctrl-x`
+
+`Y`
+
+puis appuyez sur enter
+
+`sudo reboot`
+
+**Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débugger le code.**
+
+
     
 ====================================================================================================================================
