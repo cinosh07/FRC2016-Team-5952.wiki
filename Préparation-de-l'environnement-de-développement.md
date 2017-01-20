@@ -277,6 +277,6 @@ puis appuyez sur enter
 
 **Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débugger le code.**
 
-
+`killall java`
     
 ====================================================================================================================================
