@@ -259,7 +259,7 @@ Référence: http://raspberrypi.stackexchange.com/questions/8734/execute-script-
 
 https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
 
-**Désactiver le wifi hotspot du RPI3** 
+**Désactiver le wifi hotspot du RPI3 au démarrage** 
 
 `sudo nano /etc/init.d/cameravision`
 
