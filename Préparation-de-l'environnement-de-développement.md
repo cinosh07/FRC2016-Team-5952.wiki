@@ -220,7 +220,7 @@ RobotCamera1
 
 RobotCamera2
 
-**Script a exécuter sur le raspberry pi 3 pour le système de vision**.
+**Script a exécuter sur le raspberry pi 3 pour le système de vision en mode manuel pour débugage**.
 
 `cd /home/pi/Robot2017`
 
@@ -275,7 +275,7 @@ puis appuyez sur enter
 
 `sudo reboot`
 
-**Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débugger le code.**
+**Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débuger le code en le lancant manuellement.**
 
 `killall java`
     
