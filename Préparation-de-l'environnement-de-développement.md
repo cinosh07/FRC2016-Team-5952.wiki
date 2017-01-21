@@ -206,7 +206,7 @@ https://drive.google.com/open?id=0B53vpIVH5AGyZXFFRURWUmlNeUE
 
 **Mot de passe rapsberry pi 3:** robot5952
 
-**Mot de passe Wifi du rapsberry pi 3:** À venir par message
+**Mot de passe Wifi du rapsberry pi 3:** raspberry
 
 **WIFI SSID Pour le robot de programmation**
 
