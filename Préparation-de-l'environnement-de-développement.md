@@ -16,6 +16,14 @@ https://github.com/WPIRoboticsProjects/GRIP/archive/master.zip
 
 `gradlew.bat :ui:run`
 
+**Téléchargez Maven**
+
+http://apache.forsale.plus/maven/maven-3/3.3.9/binaries/apache-maven-3.3.9-bin.zip
+
+**Installez Maven: Suivre les instruction sur la page**
+
+https://www.mkyong.com/maven/how-to-install-maven-in-windows/
+
 ====================================================================================================================================
 
 
