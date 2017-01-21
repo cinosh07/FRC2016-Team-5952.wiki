@@ -285,6 +285,6 @@ Pour désactiver de nouveau le hotspot tapez à l'invite de commande
 
 **Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débuger le code en le lancant manuellement.**
 
-`killall java`
+`sudo killall java`
     
 ====================================================================================================================================
