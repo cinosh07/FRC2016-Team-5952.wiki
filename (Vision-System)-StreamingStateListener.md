@@ -1,1 +1,1 @@
-//TODO Explique la classe StreamingStateListener.java
+//TODO Expliquer la classe StreamingStateListener.java
