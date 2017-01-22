@@ -4,6 +4,7 @@
 
 C'est une classe singleton. Donc qui est unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser et l'utiliser.
 
+
 `// Initialisation du Camera Manager`
 
 `CameraManager.getInstance().setTeamnumber(5952);`
@@ -19,6 +20,8 @@ C'est une classe singleton. Donc qui est unique et accessible dans toute les cla
 `// Arrêter le streaming de la camera usb vers le réseau interne du robot`
 
 `CameraManager.getInstance().stopStreaming();`
+
+
 
 Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. Dans le code du roborio vous y accédez comme ceci:
 
@@ -38,6 +41,8 @@ Dans l'initialisation robotInit()
 
 `camera2IP = cameraTable.getString("Camera2IP", "null");`
 
+
+
 Pour lancer le stream ou aiguiller une autre camera branchée a un autre raspberry pi. Les commandes disponible sont envoyees sous forme de int entre -1 et 2.
 
 Commandes:
@@ -49,6 +54,7 @@ Commandes:
  1 ===> Start le stream sur la camera 1 et stop le stream sur la camera 2.
 
  2 ===> Start le stream sur la camera 2 et stop le stream sur la camera 1.
+
 
 Exemple démontrant la commande -1 pour arrêter toute les cameras.
 
