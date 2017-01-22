@@ -37,3 +37,16 @@ Dans l'initialisation robotInit()
 `camera1IP = cameraTable.getString("Camera1IP", "null");`
 
 `camera2IP = cameraTable.getString("Camera2IP", "null");`
+
+Pour lancer le stream ou aiguiller une autre camera branchée a un autre raspberry pi. Les commandes disponible sont envoyees sous forme de int entre -1 et 2.
+
+Commandes:
+
+-1 ===> Arrêter le stream sur toutes les cameras.
+ 0 ===> Start le stream en mode une camera.
+ 1 ===> Start le stream sur la camera 1 et stop le stream sur la camera 2.
+ 2 ===> Start le stream sur la camera 2 et stop le stream sur la camera 1.
+
+Exemple démontrant la commande -1 pour arrêter toute les cameras.
+
+`Robot.cameraTable.putNumber("SWITCH", -1);`
