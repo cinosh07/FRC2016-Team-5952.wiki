@@ -1,4 +1,4 @@
-**Classe CameraManager:** 
+# **Classe CameraManager:** 
 
 `import org.usfirst.frc.team5952.robot.visionSystem.CameraManager;`
 
@@ -25,7 +25,8 @@ C'est une classe singleton. Donc qui est unique et accessible dans toute les cla
 
 Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. Dans le code du roborio vous y accédez comme ceci:
 
-Dans les declarations de Robot.java vous placez ceci:
+
+**Dans les declarations de Robot.java vous placez ceci:**
 
 `public static NetworkTable cameraTable;`
 
@@ -33,7 +34,8 @@ Dans les declarations de Robot.java vous placez ceci:
 
 `private static String camera2IP;`
 
-Dans l'initialisation robotInit()
+
+**Dans l'initialisation robotInit()**
 
 `cameraTable = NetworkTable.getTable("Camera");`
 
@@ -45,7 +47,7 @@ Dans l'initialisation robotInit()
 
 Pour lancer le stream ou aiguiller une autre camera branchée a un autre raspberry pi. Les commandes disponible sont envoyees sous forme de int entre -1 et 2.
 
-Commandes:
+**Commandes:**
 
 -1 ===> Arrêter le stream sur toutes les cameras.
 
@@ -56,6 +58,6 @@ Commandes:
  2 ===> Start le stream sur la camera 2 et stop le stream sur la camera 1.
 
 
-Exemple démontrant la commande -1 pour arrêter toute les cameras.
+**Exemple démontrant la commande -1 pour arrêter toute les cameras.**
 
 `Robot.cameraTable.putNumber("SWITCH", -1);`
