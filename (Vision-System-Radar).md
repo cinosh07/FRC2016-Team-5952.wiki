@@ -18,4 +18,4 @@ Le mécanisme est entraînée par de puissant servos digitale High Torque.
 
 ![radar](https://github.com/cinosh07/FRC2016-Team-5952/blob/master/Robot%202017/DOC/IMG_20170122_134849.jpg?raw=true)
 
-Il est branché a notre système de vision sur un raspberry et un board arduino mega 5960 pour contrôler les servos et le sonar.
+Il est branché a notre système de vision sur un raspberry pi 3 et un board arduino mega 5960 pour contrôler les servos, le gyro, les accéléromètres et le sonar.
