@@ -60,4 +60,6 @@ Pour lancer le stream ou aiguiller une autre camera branchée a un autre raspber
 
 **Exemple démontrant la commande -1 pour arrêter toute les cameras.**
 
+Placez cette commande Network dans la commandes de votre robot désirée. Une commande exécutée lorsqu'on presse un bouton sur le joystick par exemple.
+
 `Robot.cameraTable.putNumber("SWITCH", -1);`
