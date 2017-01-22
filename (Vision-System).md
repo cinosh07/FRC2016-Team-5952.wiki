@@ -6,7 +6,7 @@ Notre système de vision utilise un raspberryPI 3 comme coprocesseur avec une we
 
 Lorsque le système utilise plus d'une camera, les autres RPI 3 deviennent esclaves du RPI 3 numéro 1 de la chaîne. Ainsi le RPI numéro 1 arrête sa camera USB et reçoit le stream du RPI 3 qui correspond a la caméra sélectionnée. Ensuite le RPI 3 numéro 1 dirige le stream vers le dashboard. Le RPI 3 numéro 1 agit comme un proxy des autres RPI 3 de la chaîne de caméra.
 
-De plus chaque caméra est équipée de son propre senseur ultrasonique afin de donner une idée plus précise de la distance. Les informations sont renvoyés vers le robot et les commandes reçus du robot le sont avec la NetworkTables de la WPiLib.
+De plus chaque caméra est équipée de son propre senseur ultrasonique afin de donner une idée plus précise de la distance. Les informations envoyés vers le robot et les commandes reçus du robot le sont avec la classe NetworkTables de la WPiLib.
 
 http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side
 
