@@ -60,6 +60,12 @@ Pour lancer le stream ou aiguiller une autre camera branchée a un autre raspber
 
 **Exemple démontrant la commande -1 pour arrêter toute les cameras.**
 
-Placez cette commande NetworkTables dans la commande désirée de votre robot. Une commande exécutée lorsqu'on presse un bouton sur le joystick par exemple.
+Placez cette commande NetworkTables dans l'initialisation de la commande désirée de votre robot. Une commande exécutée lorsqu'on presse un bouton sur le joystick par exemple.
 
 `Robot.cameraTable.putNumber("SWITCH", -1);`
+
+Placez cette commande NetworkTables dans boucle de la commande désirée de votre robot. Une commande exécutée lors du mode autonome par exemple.
+
+`cameraTable.getString("CameraDeltaFromTarget", "null"); // Recevoir le delta par rapport a la cible`
+`cameraTable.getString("CameraDistanceFromTarget", "null"); // Recevoir la distance par rapport a la cible`
+
