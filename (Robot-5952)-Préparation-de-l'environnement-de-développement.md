@@ -150,6 +150,14 @@ https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
 https://wpilib.screenstepslive.com/s/4485/m/24194/l/687863-off-board-vision-processing-in-java
 
+https://www.eclipse.org/swt/eclipse.php
+
+http://download.eclipse.org/eclipse/downloads/drops4/R-4.6.2-201611241400/
+
+https://www.lucid-control.com/create-raspberry-pi-swt-gui-applications-with-java-and-eclipse/
+
+http://artem.gratchev.com/2015/01/choosing-java-gui-for-raspberry-pi-dashboard-application/
+
 **Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
