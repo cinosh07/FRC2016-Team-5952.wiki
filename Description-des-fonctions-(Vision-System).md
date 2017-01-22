@@ -1,8 +1,8 @@
-# **Classe CameraManager:** 
+# **Classe CameraManager** 
 
 `import org.usfirst.frc.team5952.robot.visionSystem.CameraManager;`
 
-C'est une classe singleton. Donc qui est unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser et l'utiliser.
+**C'est une classe singleton. Donc qui est unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser et l'utiliser.**
 
 
 `// Initialisation du Camera Manager`
