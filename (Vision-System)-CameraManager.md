@@ -21,11 +21,9 @@
 
 `CameraManager.getInstance().stopStreaming();`
 
-
+**Dans le code du roborio vous y accédez comme ceci:**
 
 Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. 
-
-**Dans le code du roborio vous y accédez comme ceci:**
 
 
 **Dans les declarations de Robot.java vous placez ceci:**
