@@ -18,5 +18,5 @@ Ensuite nous avons un interface de Vision System avec le système de navigation 
 
 http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
 
-Nous sommes d'avis que l'ordinateur qui contrôle le robot doit garder ses ressource systèmes entièrement disponible au contrôle a distance du robot. C'est avec un client externe, Vision System Client, monté sur un RPI3 équipé d'un écran tactile de 7 pouces avec une resolusion de 800 x 480 pixels placé a coté de l'ordinateur du driver station que nous y arrivons. Sont rôle est de recevoir le stream du serveurs cameras RPI3 numero 1, d'afficher quelques informations pertinentes, comme la distance de la cible et une mire, et des boutons actionnant quelques commandes.
+Nous sommes d'avis que l'ordinateur qui contrôle le robot doit garder ses ressource systèmes entièrement disponible au contrôle a distance du robot. Un client externe, Vision System Client, monté sur un RPI3 équipé d'un écran tactile de 7 pouces avec une résolution de 800 x 480 pixels sera placé a coté de l'ordinateur du driver station. Sont rôle est de recevoir le stream du serveurs cameras RPI3 numéro 1, d'afficher quelques informations pertinentes, comme la distance de la cible et une mire, et des boutons actionnant quelques commandes.
 
