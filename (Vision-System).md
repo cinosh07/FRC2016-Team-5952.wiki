@@ -18,3 +18,5 @@ http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-network
 
 Ensuite nous avons un interface de Vision System avec le système de navigation navX-MXP Robotics Navigation Sensor. Il comporte gyroscope, accéléromètre, magnétomètre, Intelligent Motion Processor et RoboRIO Expansion I/O offrant une précision au mode autonome et aux commandes d'alignement sur la cible visée par le Vision System.
 
+http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
+
