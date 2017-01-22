@@ -5,6 +5,7 @@
 C'est une classe singleton. Donc qui est unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser et l'utiliser.
 
 `// Initialisation du Camera Manager`
+
 `CameraManager.getInstance().setTeamnumber(5952);`
 `CameraManager.getInstance().setInputstreamport(1185);`
 `CameraManager.getInstance().setCameraName("Camera1");`
@@ -23,14 +24,10 @@ Dans les declarations vous placez ceci:
 `private static String camera1IP;`
 `private static String camera2IP;`
 
-A l'initialisation du Robot
+Dans l'initialisation robotInit()
 
-`public void robotInit() {
+`cameraTable = NetworkTable.getTable("Camera");`
 
-		cameraTable = NetworkTable.getTable("Camera");
+`camera1IP = cameraTable.getString("Camera1IP", "null");`
 
-		camera1IP = cameraTable.getString("Camera1IP", "null");
-
-		camera2IP = cameraTable.getString("Camera2IP", "null");
-
-	}`
+`camera2IP = cameraTable.getString("Camera2IP", "null");`
