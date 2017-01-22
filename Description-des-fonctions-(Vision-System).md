@@ -13,6 +13,7 @@ C'est une classe singleton. Donc qui est unique et accessible dans toute les cla
 `CameraManager.getInstance().setCameraName("Camera1");`
 
 `// Lancer le streaming de la camera usb vers le réseau interne du robot`
+
 `CameraManager.getInstance().startStreaming();`
 
 `// Arrêter le streaming de la camera usb vers le réseau interne du robot`
