@@ -146,6 +146,10 @@ https://github.com/iron-claw-972/FRC2016/blob/master/src/org/usfirst/frc/team972
 
 https://www.chiefdelphi.com/forums/showthread.php?t=152336
 
+**Comme faire un client hors bord java pour visionner le stream**
+
+https://wpilib.screenstepslive.com/s/4485/m/24194/l/687863-off-board-vision-processing-in-java
+
 **Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
