@@ -21,9 +21,9 @@
 
 `CameraManager.getInstance().stopStreaming();`
 
-**Dans le code du roborio vous y accédez comme ceci:**
+## Comment accéder au Vision System sur le RPI a partir du Roborio
 
-Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. 
+Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. Il y envoie aussi les données delta et distance par rapport a la cible.
 
 
 **Dans les declarations de Robot.java vous placez ceci:**
