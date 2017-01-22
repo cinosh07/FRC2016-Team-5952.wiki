@@ -64,6 +64,8 @@ Placez cette commande NetworkTables dans l'initialisation de la commande désir�
 
 `Robot.cameraTable.putNumber("SWITCH", -1);`
 
+**Exemple démontrant comment lire la distance et le delta par rapport a la cible vue par la camera choisies.**
+
 Placez cette commande NetworkTables dans boucle de la commande désirée de votre robot. Une commande exécutée lors du mode autonome par exemple.
 
 `Robot.cameraTable.getString("CameraDeltaFromTarget", "null"); // Recevoir le delta par rapport a la cible`
