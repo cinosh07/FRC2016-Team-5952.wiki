@@ -26,7 +26,11 @@ Dans les declarations vous placez ceci:
 A l'initialisation du Robot
 
 `public void robotInit() {
+
 		cameraTable = NetworkTable.getTable("Camera");
+
 		camera1IP = cameraTable.getString("Camera1IP", "null");
+
 		camera2IP = cameraTable.getString("Camera2IP", "null");
+
 	}`
