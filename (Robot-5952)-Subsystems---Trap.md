@@ -1,1 +1,1 @@
-//TODO Expliquer les sous-systemes Trap.java
+//TODO Expliquer le sous-système Trap.java
