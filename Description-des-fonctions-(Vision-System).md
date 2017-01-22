@@ -2,7 +2,7 @@
 
 `import org.usfirst.frc.team5952.robot.visionSystem.CameraManager;`
 
-C'est une classe singleton. Donc qui unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser.
+C'est une classe singleton. Donc qui est unique et accessible dans toute les classes du projet. On doit appeler son constructeur CameraManager.getInstance() pour pouvoir l'initialiser et l'utiliser.
 
 `// Initialisation du Camera Manager`
 `CameraManager.getInstance().setTeamnumber(5952);`
@@ -17,4 +17,18 @@ C'est une classe singleton. Donc qui unique et accessible dans toute les classes
 
 Le camera manager écoute la NetworkTables pour savoir si il faut lancer ou arrêter le stream sur le réseau ou bien arrêter le stream et le lancer a partir d'une autre caméra branchée sur un deuxième raspberry pi. Dans le code du roborio vous y accédez comme ceci:
 
+Dans les declarations vous placez ceci:
 
+`public static NetworkTable cameraTable;`
+`private static String camera1IP;`
+`private static String camera2IP;`
+
+A l'initialisation du Robot
+
+`public void robotInit() {`
+
+		`cameraTable = NetworkTable.getTable("Camera");`
+		`camera1IP = cameraTable.getString("Camera1IP", "null");`
+		`camera2IP = cameraTable.getString("Camera2IP", "null");`
+
+	`}`
