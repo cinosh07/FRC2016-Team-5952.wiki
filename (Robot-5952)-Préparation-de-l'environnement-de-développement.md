@@ -1,6 +1,4 @@
-====================================================================================================================================
-À faire sur votre ordi
-====================================================================================================================================
+# À faire sur votre ordi
 
 **Créer un compte d'utilisateur sur le site github: https://github.com/**
 
@@ -24,16 +22,10 @@ http://apache.forsale.plus/maven/maven-3/3.3.9/binaries/apache-maven-3.3.9-bin.z
 
 https://www.mkyong.com/maven/how-to-install-maven-in-windows/
 
-====================================================================================================================================
 
 
+# À Télécharger et installer
 
-
-
-
-====================================================================================================================================
-A Télécharger et installer
-====================================================================================================================================
 http://get.pi4j.com/download/pi4j-1.1.zip
 
 https://tortoisesvn.net/downloads.html
@@ -48,38 +40,16 @@ https://winscp.net/download/WinSCP-5.9.3-Setup.exe
 
 https://notepad-plus-plus.org/download/v7.3.1.html
 
-====================================================================================================================================
 
-
-
-
-
-
-====================================================================================================================================
-Pour Eclipse installer plugins dans le menu Help install new software
-====================================================================================================================================
+# Pour Eclipse installer plugins dans le menu Help install new software
 
 http://download.eclipse.org/buildship/updates/e46/releases/2.x
 
 http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la page)
 
-====================================================================================================================================
 
+# Commandes ordi Windows
 
-
-
-
-
-
-
-
-
-
-
-
-====================================================================================================================================
-Commandes ordi Windows
-====================================================================================================================================
 **Commande pour compiler le système de vision.** Les projets sont dans le répertoire workspace de Eclipse Neon. Dans le répertoire racine du projet Eclipse: (Vision System 5952). Tapez à l'invite de commande:
 
 `gradlew.bat build `
@@ -90,11 +60,9 @@ Avec WinSCP se connecter au RPI3 et transférer le contenu compilé du dossier /
 
 (Si c'est un update du code que vous faites, transférez seulement le fichier CameraVision-all.jar afin d'éviter à avoir à refaire les configurations dans le fichier config.properties en l'écrasant)
 
-====================================================================================================================================
 
-====================================================================================================================================
-Commandes et paramètres pour Raspberry Pi 3
-====================================================================================================================================
+# Commandes et paramètres pour Raspberry Pi 3
+
 **Image vierge du Raspberry PI** (Téléchargez seulement sur un seul ordinateur du lab de robotique. Sur un qui possède un lecteur de carte SD. Fichier très volumineux de 14Gb)
 
 https://drive.google.com/open?id=0B53vpIVH5AGyZXFFRURWUmlNeUE
@@ -183,5 +151,4 @@ Pour désactiver de nouveau le hotspot tapez à l'invite de commande
 **Comment stopper le process CameraVision qui tourne en background automatiquement pour pouvoir débuger le code en le lancant manuellement.**
 
 `sudo killall java`
-    
-====================================================================================================================================
+
