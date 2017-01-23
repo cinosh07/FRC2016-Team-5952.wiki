@@ -1,7 +1,6 @@
-# Commande autonome du robot (A Étudier)
-==================================================================================================================================
+# Commande autonome du robot (À Étudier)
 
-**Systeme de Navigation NAVx que l'on va utiliser pour automatiser le déplacement du robot (Système gyroscopique, compass et acceleromètre)**
+**Système de Navigation NAVx que l'on va utiliser pour automatiser le déplacement du robot (Système gyroscopique, compas et accéléromètre)**
 
 http://www.kauailabs.com/store/index.php?route=product/product&product_id=56
 
@@ -87,7 +86,7 @@ http://stackoverflow.com/questions/544824/read-file-from-serial-port-using-java
 
 http://stackoverflow.com/questions/336714/reading-serial-port-in-java
 
-**Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre**
+**Exemples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyroscope et accéléromètre**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
 
@@ -115,4 +114,4 @@ http://wpilib.screenstepslive.com/s/4485/m/13809/l/599723-joysticks
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-switches-to-control-behavior
 
-====================================================================================================================================
+==================================================================================================================================
