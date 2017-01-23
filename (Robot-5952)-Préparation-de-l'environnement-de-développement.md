@@ -158,6 +158,14 @@ https://www.lucid-control.com/create-raspberry-pi-swt-gui-applications-with-java
 
 http://artem.gratchev.com/2015/01/choosing-java-gui-for-raspberry-pi-dashboard-application/
 
+Fabrication d'un panneau de contrôle avec des potentiomètre pour l'ajustement de l'image du système de vision.
+
+http://stackoverflow.com/questions/22912681/how-to-read-pot-values-to-arduino-serial-monitor-only-when-you-move-the-pot
+
+http://stackoverflow.com/questions/544824/read-file-from-serial-port-using-java
+
+http://stackoverflow.com/questions/336714/reading-serial-port-in-java
+
 **Examples Java contrôle et lecture de servo, moteur, pneumatique, relais, senseur ultrasonique, encoder, joystick et boutons, gyros et accelerometre**
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599710-wpilib-sensor-overview
