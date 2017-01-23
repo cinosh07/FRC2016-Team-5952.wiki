@@ -158,7 +158,7 @@ https://www.lucid-control.com/create-raspberry-pi-swt-gui-applications-with-java
 
 http://artem.gratchev.com/2015/01/choosing-java-gui-for-raspberry-pi-dashboard-application/
 
-Fabrication d'un panneau de contrôle avec des potentiomètre pour l'ajustement de l'image du système de vision.
+**Fabrication d'un panneau de contrôle avec des potentiomètre pour l'ajustement de l'image du système de vision.**
 
 http://stackoverflow.com/questions/22912681/how-to-read-pot-values-to-arduino-serial-monitor-only-when-you-move-the-pot
 
