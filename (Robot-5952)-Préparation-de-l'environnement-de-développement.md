@@ -152,3 +152,7 @@ Pour désactiver de nouveau le hotspot tapez à l'invite de commande
 
 `sudo killall java`
 
+**Ouvrir un port sur le RPI3**
+
+`iptables -A INPUT -p tcp --dport 8384 -s 192.168.0.0/24 -j ACCEPT`
+
