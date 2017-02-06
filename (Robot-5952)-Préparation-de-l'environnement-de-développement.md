@@ -47,6 +47,12 @@ http://download.eclipse.org/buildship/updates/e46/releases/2.x
 
 http://www.eclipse.org/subversive/downloads.php  (Suivre les instructions sur la page)
 
+**installation du plugin Arduino pour Eclipse**
+
+https://sourceforge.net/projects/mingw/files/latest/download?source=files (Installer sur votre ordi)
+
+https://marketplace.eclipse.org/content/arduino-eclipse-plugin-named-sloeber  (Cliquez sur l'onglet {External Install Button}. ensuite glissez le bouton install sur le workspace de eclipse. Repondre oui a toute les questions.)
+
 
 # Commandes ordi Windows
 
