@@ -114,4 +114,15 @@ http://wpilib.screenstepslive.com/s/4485/m/13809/l/599723-joysticks
 
 https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-switches-to-control-behavior
 
+**Arduino**
+
+http://stackoverflow.com/questions/5697047/convert-serial-read-into-a-useable-string-using-arduino 
+
+**Networking à la competition**
+
+http://wpilib.screenstepslive.com/s/4485/m/13503/l/242608-roborio-networking 
+
+http://wpilib.screenstepslive.com/s/4485/m/24193/l/284355?data-resolve-url=true&data-manual-id=24193
+
+http://wpilib.screenstepslive.com/s/4485/m/24193/l/319135?data-resolve-url=true&data-manual-id=24193
 ==================================================================================================================================
