@@ -116,7 +116,23 @@ https://wpilib.screenstepslive.com/s/4485/m/13809/l/599709-switches-using-limit-
 
 **Arduino**
 
+https://www.arduino.cc/en/Tutorial/SoftwareSerialExample
+
 http://stackoverflow.com/questions/5697047/convert-serial-read-into-a-useable-string-using-arduino 
+
+http://howtomechatronics.com/tutorials/arduino/control-high-voltage-devices-arduino-relay-tutorial/
+
+https://www.arduino.cc/en/Tutorial/Ping
+
+https://www.arduino.cc/en/Tutorial/Potentiometer
+
+https://www.arduino.cc/en/Reference/Servo
+
+https://www.arduino.cc/en/Reference/ServoWrite
+
+http://playground.arduino.cc/uploads/Learning/relays.pdf
+
+http://makezine.com/2009/02/02/connecting-a-relay-to-arduino/
 
 **Networking à la competition**
 
